@@ -14,13 +14,17 @@ Where:
 
 ## Installation
 
-Clone the repository: git clone https://github.com/Ayush-Jaiswal-03/loan-emi-calculator.git
+Clone the repository:
+`git clone https://github.com/Ayush-Jaiswal-03/loan-emi-calculator.git`
 
-Navigate to the project: cd credit-samadhaan
+Navigate to the project:
+`cd loan-emi-calculator`
 
-Install dependencies: npm install
+Install dependencies:
+`npm install`
 
-Start the development server: npm run dev
+Start the development server:
+`npm run dev`
 
 ## Tech Stack
 
