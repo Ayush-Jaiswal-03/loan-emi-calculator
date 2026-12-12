@@ -14,17 +14,29 @@ Where:
 
 ## Installation
 
-Clone the repository:
-`git clone https://github.com/Ayush-Jaiswal-03/loan-emi-calculator.git`
+### Clone the repository:
 
-Navigate to the project:
-`cd loan-emi-calculator`
+```
+git clone https://github.com/Ayush-Jaiswal-03/loan-emi-calculator.git
+```
 
-Install dependencies:
-`npm install`
+### Navigate to the project:
 
-Start the development server:
-`npm run dev`
+```
+cd loan-emi-calculator
+```
+
+### Install dependencies:
+
+```
+npm install
+```
+
+### Start the development server:
+
+```
+npm run dev
+```
 
 ## Tech Stack
 
